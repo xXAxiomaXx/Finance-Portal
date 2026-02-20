@@ -1,0 +1,1114 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.4.2",
+  "pathMappings": {},
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/js/typescript",
+      "options": {
+        "typecheck": {
+          "targetName": "typecheck"
+        },
+        "build": {
+          "targetName": "build",
+          "configName": "tsconfig.lib.json",
+          "buildDepsName": "build-deps",
+          "watchDepsName": "watch-deps"
+        }
+      }
+    },
+    {
+      "name": "@nx/react/router-plugin",
+      "options": {
+        "buildTargetName": "build",
+        "devTargetName": "dev",
+        "startTargetName": "start",
+        "watchDepsTargetName": "watch-deps",
+        "buildDepsTargetName": "build-deps",
+        "typecheckTargetName": "typecheck"
+      }
+    },
+    {
+      "name": "@nx/eslint/plugin",
+      "options": {
+        "targetName": "lint"
+      }
+    },
+    {
+      "name": "@nx/vite/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "serveTargetName": "serve",
+        "devTargetName": "dev",
+        "previewTargetName": "preview",
+        "serveStaticTargetName": "serve-static",
+        "typecheckTargetName": "typecheck",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps"
+      }
+    },
+    {
+      "name": "@nx/playwright/plugin",
+      "options": {
+        "targetName": "e2e",
+        "ciTargetName": "e2e-ci"
+      }
+    },
+    {
+      "name": "@nx/js/typescript",
+      "options": {
+        "typecheck": {
+          "targetName": "typecheck"
+        }
+      }
+    },
+    {
+      "name": "@nx/vitest",
+      "version": "22.4.2",
+      "options": {
+        "testTargetName": "test"
+      }
+    },
+    {
+      "name": "@nx/rspack/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "serveTargetName": "serve",
+        "serveStaticTargetName": "serve-static",
+        "previewTargetName": "preview",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps"
+      }
+    },
+    {
+      "name": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".editorconfig",
+        "hash": "11532813898455409296"
+      },
+      {
+        "file": ".gemini/settings.json",
+        "hash": "10806997076034305161"
+      },
+      {
+        "file": ".github/workflows/ci.yml",
+        "hash": "6707813567012671855"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "9286304369575809119"
+      },
+      {
+        "file": ".mcp.json",
+        "hash": "7414543004516674486"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "17085498363870782104"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "6820402234827505055"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "11309362834336059819"
+      },
+      {
+        "file": ".vscode/launch.json",
+        "hash": "1840969730177852341"
+      },
+      {
+        "file": "AGENTS.md",
+        "hash": "7581461091827600493"
+      },
+      {
+        "file": "CLAUDE.md",
+        "hash": "7581461091827600493"
+      },
+      {
+        "file": "README.md",
+        "hash": "6684613115723907784"
+      },
+      {
+        "file": "apps/api/main.py",
+        "hash": "1529967053307905651"
+      },
+      {
+        "file": "apps/api/requirements.txt",
+        "hash": "13621728353293589427"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "4676089676754415609"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "6870352021923392442"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": "nx.json",
+        "hash": "8456182201152585643"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "3150968158896498552"
+      },
+      {
+        "file": "package.json",
+        "hash": "13583321073066908497"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "11425542451184225164"
+      },
+      {
+        "file": "tsconfig.json",
+        "hash": "15444726269647982673"
+      },
+      {
+        "file": "vitest.workspace.ts",
+        "hash": "382902831997169314"
+      }
+    ],
+    "projectFileMap": {
+      "@org/api-products": [
+        {
+          "file": "libs/api/products/README.md",
+          "hash": "13145352365165039727"
+        },
+        {
+          "file": "libs/api/products/eslint.config.mjs",
+          "hash": "3347198301331066950",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/api/products/package.json",
+          "hash": "10604871426222399804",
+          "deps": [
+            "@org/models",
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "libs/api/products/src/index.ts",
+          "hash": "3043315232211563805"
+        },
+        {
+          "file": "libs/api/products/src/lib/products.service.spec.ts",
+          "hash": "6674101612968027866",
+          "deps": [
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/api/products/src/lib/products.service.ts",
+          "hash": "8974282816506562036",
+          "deps": [
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/api/products/tsconfig.json",
+          "hash": "10350118006677734429"
+        },
+        {
+          "file": "libs/api/products/tsconfig.lib.json",
+          "hash": "97848623945748110"
+        },
+        {
+          "file": "libs/api/products/tsconfig.spec.json",
+          "hash": "13954730633343503940"
+        },
+        {
+          "file": "libs/api/products/vitest.config.ts",
+          "hash": "14188758467516460483",
+          "deps": [
+            "npm:vitest"
+          ]
+        }
+      ],
+      "@org/shared-test-utils": [
+        {
+          "file": "libs/shared/test-utils/package.json",
+          "hash": "7360639958587565321",
+          "deps": [
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/shared/test-utils/src/index.ts",
+          "hash": "4848564961970472774"
+        },
+        {
+          "file": "libs/shared/test-utils/src/lib/mock-data.ts",
+          "hash": "17922295561210505375",
+          "deps": [
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/shared/test-utils/src/lib/test-render.tsx",
+          "hash": "15989183560295239057",
+          "deps": [
+            "npm:react",
+            "npm:@testing-library/react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "libs/shared/test-utils/tsconfig.json",
+          "hash": "7220533857271360532"
+        },
+        {
+          "file": "libs/shared/test-utils/tsconfig.lib.json",
+          "hash": "12580388155137404116"
+        }
+      ],
+      "investimentos": [
+        {
+          "file": "apps/investimentos/eslint.config.mjs",
+          "hash": "8789163670399984295",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "apps/investimentos/jest.config.cts",
+          "hash": "2991334289514562266"
+        },
+        {
+          "file": "apps/investimentos/module-federation.config.ts",
+          "hash": "16796788597388356824",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "apps/investimentos/out-tsc/jest/jest.config.d.cts",
+          "hash": "1275221493180252045"
+        },
+        {
+          "file": "apps/investimentos/out-tsc/jest/jest.config.d.cts.map",
+          "hash": "1797247922020945338"
+        },
+        {
+          "file": "apps/investimentos/out-tsc/jest/src/app/app.spec.d.ts",
+          "hash": "6105918106945270392"
+        },
+        {
+          "file": "apps/investimentos/out-tsc/jest/src/app/app.spec.d.ts.map",
+          "hash": "10713649431750075048"
+        },
+        {
+          "file": "apps/investimentos/out-tsc/jest/tsconfig.spec.tsbuildinfo",
+          "hash": "1502246674511159263"
+        },
+        {
+          "file": "apps/investimentos/package.json",
+          "hash": "843016038737830311"
+        },
+        {
+          "file": "apps/investimentos/postcss.config.js",
+          "hash": "2759402739052110475"
+        },
+        {
+          "file": "apps/investimentos/rspack.config.ts",
+          "hash": "6726735542597983718",
+          "deps": [
+            "npm:@nx/rspack",
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "apps/investimentos/src/app/app.module.css",
+          "hash": "8887387885984320532"
+        },
+        {
+          "file": "apps/investimentos/src/app/app.spec.tsx",
+          "hash": "16444846766414123893",
+          "deps": [
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "apps/investimentos/src/app/app.tsx",
+          "hash": "15058714905726392947",
+          "deps": [
+            "npm:react",
+            "npm:recharts",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "apps/investimentos/src/app/nx-welcome.tsx",
+          "hash": "2348102959109701629"
+        },
+        {
+          "file": "apps/investimentos/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/investimentos/src/bootstrap.tsx",
+          "hash": "3321746899601999279",
+          "deps": [
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/investimentos/src/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "apps/investimentos/src/index.html",
+          "hash": "3829456550680135541"
+        },
+        {
+          "file": "apps/investimentos/src/main.ts",
+          "hash": "10018980967429810802"
+        },
+        {
+          "file": "apps/investimentos/src/remote-entry.ts",
+          "hash": "16889477869301519830"
+        },
+        {
+          "file": "apps/investimentos/src/styles.css",
+          "hash": "9540575453073076294"
+        },
+        {
+          "file": "apps/investimentos/tailwind.config.js",
+          "hash": "13090734457927965885",
+          "deps": [
+            "npm:@nx/react"
+          ]
+        },
+        {
+          "file": "apps/investimentos/tsconfig.app.json",
+          "hash": "14547323414434156253"
+        },
+        {
+          "file": "apps/investimentos/tsconfig.json",
+          "hash": "9240132813632071828"
+        },
+        {
+          "file": "apps/investimentos/tsconfig.spec.json",
+          "hash": "14649897640918913126"
+        }
+      ],
+      "extrato": [
+        {
+          "file": "apps/extrato/eslint.config.mjs",
+          "hash": "8789163670399984295",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "apps/extrato/jest.config.cts",
+          "hash": "11716336080150230684"
+        },
+        {
+          "file": "apps/extrato/module-federation.config.ts",
+          "hash": "13238607394104066074",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "apps/extrato/out-tsc/jest/jest.config.d.cts",
+          "hash": "1275221493180252045"
+        },
+        {
+          "file": "apps/extrato/out-tsc/jest/jest.config.d.cts.map",
+          "hash": "1797247922020945338"
+        },
+        {
+          "file": "apps/extrato/out-tsc/jest/src/app/app.spec.d.ts",
+          "hash": "6105918106945270392"
+        },
+        {
+          "file": "apps/extrato/out-tsc/jest/src/app/app.spec.d.ts.map",
+          "hash": "10713649431750075048"
+        },
+        {
+          "file": "apps/extrato/out-tsc/jest/tsconfig.spec.tsbuildinfo",
+          "hash": "9276967637969546505"
+        },
+        {
+          "file": "apps/extrato/package.json",
+          "hash": "1066851487955541917"
+        },
+        {
+          "file": "apps/extrato/postcss.config.js",
+          "hash": "2759402739052110475"
+        },
+        {
+          "file": "apps/extrato/rspack.config.ts",
+          "hash": "2125225750629232422",
+          "deps": [
+            "npm:@nx/rspack",
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "apps/extrato/src/app/app.module.css",
+          "hash": "8887387885984320532"
+        },
+        {
+          "file": "apps/extrato/src/app/app.spec.tsx",
+          "hash": "451170941442361649",
+          "deps": [
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "apps/extrato/src/app/app.tsx",
+          "hash": "12350105126555902449",
+          "deps": [
+            "npm:react",
+            "npm:lucide-react"
+          ]
+        },
+        {
+          "file": "apps/extrato/src/app/nx-welcome.tsx",
+          "hash": "2348102959109701629"
+        },
+        {
+          "file": "apps/extrato/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/extrato/src/bootstrap.tsx",
+          "hash": "3321746899601999279",
+          "deps": [
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/extrato/src/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "apps/extrato/src/index.html",
+          "hash": "12872812073445943010"
+        },
+        {
+          "file": "apps/extrato/src/main.ts",
+          "hash": "10018980967429810802"
+        },
+        {
+          "file": "apps/extrato/src/remote-entry.ts",
+          "hash": "16889477869301519830"
+        },
+        {
+          "file": "apps/extrato/src/styles.css",
+          "hash": "9540575453073076294"
+        },
+        {
+          "file": "apps/extrato/tailwind.config.js",
+          "hash": "13090734457927965885",
+          "deps": [
+            "npm:@nx/react"
+          ]
+        },
+        {
+          "file": "apps/extrato/tsconfig.app.json",
+          "hash": "14547323414434156253"
+        },
+        {
+          "file": "apps/extrato/tsconfig.json",
+          "hash": "9240132813632071828"
+        },
+        {
+          "file": "apps/extrato/tsconfig.spec.json",
+          "hash": "14649897640918913126"
+        }
+      ],
+      "@org/shop-shared-ui": [
+        {
+          "file": "libs/shop/shared-ui/.babelrc",
+          "hash": "15003411175763814189"
+        },
+        {
+          "file": "libs/shop/shared-ui/README.md",
+          "hash": "11955165023262085986"
+        },
+        {
+          "file": "libs/shop/shared-ui/eslint.config.mjs",
+          "hash": "14996821993041262481",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/shop/shared-ui/package.json",
+          "hash": "18017656076289891550",
+          "deps": [
+            "@org/models",
+            "@org/shared-test-utils"
+          ]
+        },
+        {
+          "file": "libs/shop/shared-ui/src/index.ts",
+          "hash": "16324419766475030750"
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/error-message/error-message.module.css",
+          "hash": "3660617894350128125"
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/error-message/error-message.spec.tsx",
+          "hash": "4904318121346013562",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/error-message/error-message.tsx",
+          "hash": "4848691131147095843"
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/loading-spinner/loading-spinner.module.css",
+          "hash": "8845943782548171118"
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/loading-spinner/loading-spinner.spec.tsx",
+          "hash": "11933440099345634595",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/loading-spinner/loading-spinner.tsx",
+          "hash": "3411532369621038334"
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/product-card/product-card.module.css",
+          "hash": "14446101988561196119"
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/product-card/product-card.spec.tsx",
+          "hash": "9692499201287490138",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react",
+            "@org/shared-test-utils"
+          ]
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/product-card/product-card.tsx",
+          "hash": "4982498568678629967",
+          "deps": [
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/product-grid/product-grid.module.css",
+          "hash": "8607902812251143013"
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/product-grid/product-grid.spec.tsx",
+          "hash": "3241936204696627595",
+          "deps": [
+            "npm:vitest",
+            "npm:@testing-library/react",
+            "@org/shared-test-utils"
+          ]
+        },
+        {
+          "file": "libs/shop/shared-ui/src/lib/product-grid/product-grid.tsx",
+          "hash": "9454380864136755448",
+          "deps": [
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/shop/shared-ui/src/test-setup.ts",
+          "hash": "6990492438900336337",
+          "deps": [
+            "npm:@testing-library/jest-dom"
+          ]
+        },
+        {
+          "file": "libs/shop/shared-ui/tsconfig.json",
+          "hash": "11982885393580455678"
+        },
+        {
+          "file": "libs/shop/shared-ui/tsconfig.lib.json",
+          "hash": "15785391454158380227"
+        },
+        {
+          "file": "libs/shop/shared-ui/tsconfig.spec.json",
+          "hash": "6093453376065871837"
+        },
+        {
+          "file": "libs/shop/shared-ui/vite.config.ts",
+          "hash": "385056696164939476",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ],
+      "@org/shop-data": [
+        {
+          "file": "libs/shop/data/.babelrc",
+          "hash": "15003411175763814189"
+        },
+        {
+          "file": "libs/shop/data/README.md",
+          "hash": "1361895933953835883"
+        },
+        {
+          "file": "libs/shop/data/eslint.config.mjs",
+          "hash": "14996821993041262481",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/shop/data/package.json",
+          "hash": "3607181477723246928",
+          "deps": [
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/shop/data/src/index.ts",
+          "hash": "16568685932600211222"
+        },
+        {
+          "file": "libs/shop/data/src/lib/hooks/use-categories.spec.ts",
+          "hash": "14134639995329295587",
+          "deps": [
+            "npm:@testing-library/react",
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "libs/shop/data/src/lib/hooks/use-product.spec.ts",
+          "hash": "10679088524196691813",
+          "deps": [
+            "npm:@testing-library/react",
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "libs/shop/data/src/lib/hooks/use-product.ts",
+          "hash": "3586519217573525978",
+          "deps": [
+            "npm:react",
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/shop/data/src/lib/hooks/use-products.spec.ts",
+          "hash": "11063136220254879834",
+          "deps": [
+            "npm:@testing-library/react",
+            "npm:vitest",
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/shop/data/src/lib/hooks/use-products.ts",
+          "hash": "8252807653263086405",
+          "deps": [
+            "npm:react",
+            "@org/models"
+          ]
+        },
+        {
+          "file": "libs/shop/data/src/test-setup.ts",
+          "hash": "6990492438900336337",
+          "deps": [
+            "npm:@testing-library/jest-dom"
+          ]
+        },
+        {
+          "file": "libs/shop/data/tsconfig.json",
+          "hash": "11982885393580455678"
+        },
+        {
+          "file": "libs/shop/data/tsconfig.lib.json",
+          "hash": "17004255321608051417"
+        },
+        {
+          "file": "libs/shop/data/tsconfig.spec.json",
+          "hash": "6824209382433923039"
+        },
+        {
+          "file": "libs/shop/data/vite.config.ts",
+          "hash": "16395175101321540849",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ],
+      "shell": [
+        {
+          "file": "apps/shell/eslint.config.mjs",
+          "hash": "8789163670399984295",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "apps/shell/jest.config.cts",
+          "hash": "10404273385433239274"
+        },
+        {
+          "file": "apps/shell/module-federation.config.ts",
+          "hash": "2771604296724684090",
+          "deps": [
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "apps/shell/out-tsc/jest/jest.config.d.cts",
+          "hash": "1275221493180252045"
+        },
+        {
+          "file": "apps/shell/out-tsc/jest/jest.config.d.cts.map",
+          "hash": "1797247922020945338"
+        },
+        {
+          "file": "apps/shell/out-tsc/jest/src/app/app.spec.d.ts",
+          "hash": "6105918106945270392"
+        },
+        {
+          "file": "apps/shell/out-tsc/jest/src/app/app.spec.d.ts.map",
+          "hash": "10713649431750075048"
+        },
+        {
+          "file": "apps/shell/out-tsc/jest/tsconfig.spec.tsbuildinfo",
+          "hash": "1513476216407562242"
+        },
+        {
+          "file": "apps/shell/package.json",
+          "hash": "17500343725157562681",
+          "deps": [
+            "extrato",
+            "investimentos"
+          ]
+        },
+        {
+          "file": "apps/shell/postcss.config.js",
+          "hash": "2759402739052110475"
+        },
+        {
+          "file": "apps/shell/rspack.config.ts",
+          "hash": "14160514423377926031",
+          "deps": [
+            "npm:@nx/rspack",
+            "npm:@nx/module-federation"
+          ]
+        },
+        {
+          "file": "apps/shell/src/app/app.module.css",
+          "hash": "8887387885984320532"
+        },
+        {
+          "file": "apps/shell/src/app/app.spec.tsx",
+          "hash": "8382907274303470250",
+          "deps": [
+            "npm:@testing-library/react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/shell/src/app/app.tsx",
+          "hash": "14405564728830446134",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            [
+              "extrato",
+              "dynamic"
+            ],
+            [
+              "investimentos",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "apps/shell/src/app/login.tsx",
+          "hash": "3083159781884815403",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "apps/shell/src/app/nx-welcome.tsx",
+          "hash": "2348102959109701629"
+        },
+        {
+          "file": "apps/shell/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/shell/src/bootstrap.tsx",
+          "hash": "848290857138961582",
+          "deps": [
+            "npm:react",
+            "npm:react-dom",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/shell/src/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "apps/shell/src/index.html",
+          "hash": "8220279410159241849"
+        },
+        {
+          "file": "apps/shell/src/main.ts",
+          "hash": "14701344671644104227"
+        },
+        {
+          "file": "apps/shell/src/styles.css",
+          "hash": "9540575453073076294"
+        },
+        {
+          "file": "apps/shell/tailwind.config.js",
+          "hash": "13090734457927965885",
+          "deps": [
+            "npm:@nx/react"
+          ]
+        },
+        {
+          "file": "apps/shell/tsconfig.app.json",
+          "hash": "15107172408214722466"
+        },
+        {
+          "file": "apps/shell/tsconfig.json",
+          "hash": "9240132813632071828"
+        },
+        {
+          "file": "apps/shell/tsconfig.spec.json",
+          "hash": "14649897640918913126"
+        }
+      ],
+      "@org/shop-feature-product-detail": [
+        {
+          "file": "libs/shop/feature-product-detail/.babelrc",
+          "hash": "15003411175763814189"
+        },
+        {
+          "file": "libs/shop/feature-product-detail/README.md",
+          "hash": "9560132739343374689"
+        },
+        {
+          "file": "libs/shop/feature-product-detail/eslint.config.mjs",
+          "hash": "14996821993041262481",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-product-detail/package.json",
+          "hash": "17642386657125774404",
+          "deps": [
+            "@org/shop-data",
+            "@org/shop-shared-ui"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-product-detail/src/index.ts",
+          "hash": "7915225238466689503"
+        },
+        {
+          "file": "libs/shop/feature-product-detail/src/lib/product-detail/product-detail.module.css",
+          "hash": "13762163266501646105"
+        },
+        {
+          "file": "libs/shop/feature-product-detail/src/lib/product-detail/product-detail.spec.tsx",
+          "hash": "5325973328292777764",
+          "deps": [
+            "npm:@testing-library/react",
+            "npm:vitest",
+            "npm:react-router-dom",
+            "@org/shop-data"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-product-detail/src/lib/product-detail/product-detail.tsx",
+          "hash": "194942872432697100",
+          "deps": [
+            "npm:react-router-dom",
+            "@org/shop-data",
+            "@org/shop-shared-ui"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-product-detail/src/test-setup.ts",
+          "hash": "6990492438900336337",
+          "deps": [
+            "npm:@testing-library/jest-dom"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-product-detail/tsconfig.json",
+          "hash": "11982885393580455678"
+        },
+        {
+          "file": "libs/shop/feature-product-detail/tsconfig.lib.json",
+          "hash": "11510248552361111824"
+        },
+        {
+          "file": "libs/shop/feature-product-detail/tsconfig.spec.json",
+          "hash": "6093453376065871837"
+        },
+        {
+          "file": "libs/shop/feature-product-detail/vite.config.ts",
+          "hash": "6009820608504546449",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ],
+      "@org/shop-feature-products": [
+        {
+          "file": "libs/shop/feature-products/.babelrc",
+          "hash": "15003411175763814189"
+        },
+        {
+          "file": "libs/shop/feature-products/README.md",
+          "hash": "15763659174863116057"
+        },
+        {
+          "file": "libs/shop/feature-products/eslint.config.mjs",
+          "hash": "14996821993041262481",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-products/package.json",
+          "hash": "2530869292941824561",
+          "deps": [
+            "@org/models",
+            "@org/shop-data",
+            "@org/shop-shared-ui"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-products/src/index.ts",
+          "hash": "9965990953473796009"
+        },
+        {
+          "file": "libs/shop/feature-products/src/lib/product-list/product-list.module.css",
+          "hash": "5009151507370465983"
+        },
+        {
+          "file": "libs/shop/feature-products/src/lib/product-list/product-list.spec.tsx",
+          "hash": "14644506612370291524",
+          "deps": [
+            "npm:@testing-library/react",
+            "npm:vitest",
+            "npm:react-router-dom",
+            "@org/shop-data"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-products/src/lib/product-list/product-list.tsx",
+          "hash": "14620930849283006581",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom",
+            "@org/models",
+            "@org/shop-data",
+            "@org/shop-shared-ui"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-products/src/test-setup.ts",
+          "hash": "6990492438900336337",
+          "deps": [
+            "npm:@testing-library/jest-dom"
+          ]
+        },
+        {
+          "file": "libs/shop/feature-products/tsconfig.json",
+          "hash": "11982885393580455678"
+        },
+        {
+          "file": "libs/shop/feature-products/tsconfig.lib.json",
+          "hash": "14633135387735973464"
+        },
+        {
+          "file": "libs/shop/feature-products/tsconfig.spec.json",
+          "hash": "6093453376065871837"
+        },
+        {
+          "file": "libs/shop/feature-products/vite.config.ts",
+          "hash": "3259538537390597435",
+          "deps": [
+            "npm:vite",
+            "npm:@vitejs/plugin-react"
+          ]
+        }
+      ],
+      "@org/models": [
+        {
+          "file": "libs/shared/models/README.md",
+          "hash": "16853727045832368699"
+        },
+        {
+          "file": "libs/shared/models/eslint.config.mjs",
+          "hash": "15531309202602760117"
+        },
+        {
+          "file": "libs/shared/models/package.json",
+          "hash": "15519870407345123391"
+        },
+        {
+          "file": "libs/shared/models/src/index.ts",
+          "hash": "8797999713945344344"
+        },
+        {
+          "file": "libs/shared/models/src/lib/product.model.ts",
+          "hash": "15362231404538611152"
+        },
+        {
+          "file": "libs/shared/models/tsconfig.json",
+          "hash": "10350118006677734429"
+        },
+        {
+          "file": "libs/shared/models/tsconfig.lib.json",
+          "hash": "4715490808522074292"
+        },
+        {
+          "file": "libs/shared/models/tsconfig.spec.json",
+          "hash": "13241195357341538707"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "1155376443499913387"
+}

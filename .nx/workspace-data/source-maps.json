@@ -1,0 +1,3334 @@
+{
+  "apps/extrato": {
+    "root": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.dependsOn": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.cache": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.inputs": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.outputs": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.executor": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.cwd": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.command": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "apps/extrato/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.lint": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "apps/extrato/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.build": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.cache": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.dependsOn": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.inputs": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.outputs": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.syncGenerators": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.executor": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.cwd": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.args": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.env": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.command": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.continuous": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.syncGenerators": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.executor": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.args": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.env": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.command": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.continuous": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.syncGenerators": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.executor": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.cwd": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.args": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.env": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.command": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.dependsOn": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.continuous": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.executor": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.syncGenerators": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options.buildTarget": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options.spa": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options.port": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build-deps": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "apps/extrato/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.test": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.cache": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.inputs": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.outputs": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.executor": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.cwd": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.env": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.command": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.command": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "apps/extrato/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "name": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.dependsOn": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.options.port": [
+      "apps/extrato/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "apps/investimentos": {
+    "root": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.dependsOn": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.cache": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.inputs": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.outputs": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.executor": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.cwd": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.command": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "apps/investimentos/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.lint": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "apps/investimentos/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.build": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.cache": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.dependsOn": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.inputs": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.outputs": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.syncGenerators": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.executor": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.cwd": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.args": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.env": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.command": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.continuous": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.syncGenerators": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.executor": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.args": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.env": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.command": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.continuous": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.syncGenerators": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.executor": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.cwd": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.args": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.env": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.command": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.dependsOn": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.continuous": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.executor": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.syncGenerators": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options.buildTarget": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options.spa": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options.port": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build-deps": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "apps/investimentos/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.test": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.cache": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.inputs": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.outputs": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.executor": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.cwd": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.env": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.command": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.command": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "apps/investimentos/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "name": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.dependsOn": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.options.port": [
+      "apps/investimentos/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "apps/shell": {
+    "root": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.dependsOn": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.cache": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.inputs": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.outputs": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.executor": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.cwd": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.command": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "apps/shell/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.lint": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "apps/shell/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.build": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.options": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.cache": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.dependsOn": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.build.inputs": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.outputs": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.syncGenerators": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.executor": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.cwd": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.args": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.env": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build.options.command": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.continuous": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.syncGenerators": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.executor": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.cwd": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.args": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.env": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve.options.command": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.continuous": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.syncGenerators": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.executor": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.cwd": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.args": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.env": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.preview.options.command": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.dependsOn": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.continuous": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.executor": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.syncGenerators": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options.buildTarget": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.serve-static.options.spa": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build-deps": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "apps/shell/rspack.config.ts",
+      "@nx/rspack/plugin"
+    ],
+    "targets.test": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.cache": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.inputs": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.outputs": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.executor": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.cwd": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.env": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.command": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.command": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "apps/shell/jest.config.cts",
+      "@nx/jest/plugin"
+    ],
+    "name": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.dependsOn": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.serve.options.port": [
+      "apps/shell/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "libs/api/products": {
+    "root": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "libs/api/products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.dependsOn": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.cache": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.inputs": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.outputs": [
+      "libs/api/products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.executor": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.cwd": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.command": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "libs/api/products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "libs/api/products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "libs/api/products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "libs/api/products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.dependsOn": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.options": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.cache": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.inputs": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.outputs": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.syncGenerators": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.metadata": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.executor": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.options.cwd": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.options.command": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.metadata.technologies": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.metadata.technologies.0": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.metadata.description": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.metadata.help": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.metadata.help.command": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build.metadata.help.example": [
+      "libs/api/products/tsconfig.lib.json",
+      "@nx/js/typescript"
+    ],
+    "targets.build-deps": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.lint": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "libs/api/products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.test": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.cache": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.inputs": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.outputs": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.executor": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.cwd": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.command": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help.command": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies.1": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "projectType": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies.1": [
+      "libs/api/products/vitest.config.ts",
+      "@nx/vitest"
+    ],
+    "name": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.scope:api": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "libs/api/products/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "libs/shared/test-utils": {
+    "root": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.dependsOn": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.cache": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.inputs": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.outputs": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.executor": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.cwd": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.command": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "libs/shared/test-utils/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.lint": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "name": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "sourceRoot": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "projectType": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.type:utility": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.scope:shared": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "libs/shared/test-utils/package.json",
+      "nx/core/package-json"
+    ]
+  },
+  "libs/shop/data": {
+    "root": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "libs/shop/data/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.dependsOn": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.cache": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.inputs": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.outputs": [
+      "libs/shop/data/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.executor": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.cwd": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.command": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "libs/shop/data/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "libs/shop/data/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "libs/shop/data/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "libs/shop/data/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.lint": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "libs/shop/data/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.test": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.cache": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.inputs": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.outputs": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.executor": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.cwd": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.command": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help.command": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies.1": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.build-deps": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "projectType": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies.1": [
+      "libs/shop/data/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "name": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.scope:shop": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.type:data": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "libs/shop/data/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "libs/shop/feature-product-detail": {
+    "root": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "libs/shop/feature-product-detail/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.dependsOn": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.cache": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.inputs": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.outputs": [
+      "libs/shop/feature-product-detail/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.executor": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.cwd": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.command": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "libs/shop/feature-product-detail/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "libs/shop/feature-product-detail/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "libs/shop/feature-product-detail/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "libs/shop/feature-product-detail/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.lint": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "libs/shop/feature-product-detail/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.test": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.cache": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.inputs": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.outputs": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.executor": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.cwd": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.command": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help.command": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies.1": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.build-deps": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "projectType": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies.1": [
+      "libs/shop/feature-product-detail/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "name": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.scope:shop": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.type:feature": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "libs/shop/feature-product-detail/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "libs/shop/feature-products": {
+    "root": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "libs/shop/feature-products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.dependsOn": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.cache": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.inputs": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.outputs": [
+      "libs/shop/feature-products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.executor": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.cwd": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.command": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "libs/shop/feature-products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "libs/shop/feature-products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "libs/shop/feature-products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "libs/shop/feature-products/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.lint": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "libs/shop/feature-products/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.test": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.cache": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.inputs": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.outputs": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.executor": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.cwd": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.command": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help.command": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies.1": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.build-deps": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "projectType": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies.1": [
+      "libs/shop/feature-products/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "name": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.scope:shop": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.type:feature": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "libs/shop/feature-products/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "libs/shop/shared-ui": {
+    "root": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "libs/shop/shared-ui/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.dependsOn": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.cache": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.inputs": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.outputs": [
+      "libs/shop/shared-ui/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.executor": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.cwd": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.command": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "libs/shop/shared-ui/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "libs/shop/shared-ui/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "libs/shop/shared-ui/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "libs/shop/shared-ui/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.lint": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "libs/shop/shared-ui/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.test": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.cache": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.inputs": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.outputs": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.executor": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.cwd": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.options.command": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.help.command": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies.1": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.build-deps": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "projectType": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "targets.test.metadata.technologies.1": [
+      "libs/shop/shared-ui/vite.config.ts",
+      "@nx/vitest"
+    ],
+    "name": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.scope:shop": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.type:ui": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "libs/shop/shared-ui/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "libs/shared/models": {
+    "root": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "libs/shared/models/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.typecheck": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.dependsOn": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.cache": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.inputs": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.outputs": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.syncGenerators": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.executor": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.cwd": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.options.command": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.description": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "libs/shared/models/tsconfig.json",
+      "@nx/js/typescript"
+    ],
+    "name": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.scope:shared": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.type:data": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "libs/shared/models/package.json",
+      "nx/core/package-json"
+    ]
+  }
+}
